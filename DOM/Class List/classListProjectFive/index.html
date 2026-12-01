@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Accordion</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <h1>Frequently Asked Question</h1>
+
+  <div class="midAccord">
+    <div>
+      <h3>What is an accordion UI component and when should I use it? <span>▼</span></h3>
+      <p class="para">An accordion is a collapsible list of headings that expands or collapses content panels on click. Use it to keep dense pages clean and scannable so users only open the sections they need.</p>
+    </div>
+    <div>
+      <h3>How do I toggle an accordion item open and closed with JavaScript?<span>▼</span></h3></h3>
+      <p class="para">Attach a click event listener to each accordion header or button, toggle an active class (like open or active) using classList.toggle(), and expand or collapse the matching content panel.</p>
+    </div>
+    <div>
+      <h3>Can multiple accordion items stay open at the same time? <span>▼</span></h3></h3>
+      <p class="para">Yes, if each item manages its own open state independently, multiple panels can stay open together. For single-open behavior, close other open items before opening the clicked one.</p>
+    </div>
+    <div>
+      <h3>How can I make an accordion accessible for keyboard and screen-reader users? <span>▼</span></h3></h3>
+      <p class="para">Use semantic elements for the triggers, keep aria-expanded synced (true or false) with the open state, and ensure users can move focus and toggle items cleanly with Enter or Space.</p>
+    </div>
+    
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
