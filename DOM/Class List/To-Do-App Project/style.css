@@ -1,0 +1,179 @@
+*{
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+  font-family: 'Poppins', sans-serif; 
+}
+body{
+  background-color: #0F172A;
+  color: #F8FAFC;
+}
+header{
+  margin: 40px 0px 30px 0px;
+  text-align: center;
+}
+#search-bar {
+  display: flex;
+  justify-content: center;
+}
+#search-bar input, #input input{
+  padding: 20px 24px;
+  background: #1E293B;
+  color: #F8FAFC;
+  border-radius: 24px;
+  border: none;
+  outline: none;
+  width: 95%;
+}
+#task-list-heading{
+  text-align: center;
+  margin: 25px 0px;
+}
+.demo-list{
+  display: flex;
+  justify-content: space-between;
+  gap: 8px;
+  width: 95%;
+  margin: 20px auto 5px auto;
+  padding: 10px 18px;
+  border: 2px solid white;
+  border-radius: 24px; 
+}
+
+#input{
+  display: flex;
+  position: fixed;
+  bottom: 5px;
+  left: 20px;
+}
+
+.hide{
+  display: none !important; 
+}
+.button{
+  display: flex;
+  gap: 12px;
+}
+.edit-btn, .delete-btn{
+  background: transparent;
+  border: none;
+  outline: none;
+  color: white;
+  font-size: 16px;
+}
+.edit-btn{
+  color: #60A5FA;
+}
+.delete-btn{
+  color: #EF4444;
+}
+.output{
+  display: flex;
+  gap: 8px;
+}
+.delete-module, .edit-module{
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  background-color: #1E293B;
+  width: 320px;
+  min-height: 180px;
+  padding: 24px;
+  border-radius: 18px;
+  border: 1px solid #334155;
+  box-shadow: 0 10px 35px rgba(0, 0, 0, 0.35);
+  position: fixed;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  z-index: 9999;
+  animation: popIn 0.25s ease;
+}
+.delete-module{
+  font-size: 18px;
+}
+.delete-module-btn button, .edit-module-btn button{
+  height: 42px;
+  border-radius: 10px;
+  font-size: 14px;
+  font-weight: 500;
+  color: #F8FAFC;
+  border: none;
+  padding: 5px 16px;
+  cursor: pointer;
+  transition: transform 0.2s, filter 0.2s, box-shadow 0.2s;
+}
+.delete-module-btn .cancel-btn {
+  background-color: #334155;
+}
+.delete-btn2{
+  background-color: #EF4444;
+}
+
+.edit-module input{
+  outline: none;
+  padding: 12px 20px;
+  border-radius: 24px;
+  background-color: #0F172A;
+  color: #F8FAFC;
+  border: 1px solid #334155;
+}
+.edit-module-btn button{
+  margin: 12px 0px;
+}
+.edit-module-btn .cancel-btn{
+  background-color: #334155;
+}
+.edit-module-btn .save-btn{
+  background-color: #3B82F6;
+}
+
+
+
+
+
+/* Button Hover Effects */
+.edit-btn,
+.delete-btn {
+  cursor: pointer;
+  transition: transform 0.2s ease, opacity 0.2s ease;
+}
+
+.edit-btn:hover,
+.delete-btn:hover {
+  transform: scale(1.2);
+  opacity: 0.8;
+}
+
+/* Modal Button Hover */
+.delete-module-btn button:hover,
+.edit-module-btn button:hover {
+  filter: brightness(1.15);
+  transform: translateY(-2px);
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.25);
+}
+
+/* Button Click Effect */
+button:not(.checkbox):active {
+  transform: scale(0.95);
+}
+
+/* Input Focus */
+input:not([type="checkbox"]):focus {
+  box-shadow: 0 0 0 2px #3B82F6;
+  transition: box-shadow 0.2s ease;
+}
+
+/* Modal Animation */
+@keyframes popIn {
+  from {
+    opacity: 0;
+    transform: translate(-50%, -45%) scale(0.95);
+  }
+  to {
+    opacity: 1;
+    transform: translate(-50%, -50%) scale(1);
+  }
+}
+
+
