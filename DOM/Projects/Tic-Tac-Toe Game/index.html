@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="style.css">
+  <title>To Do App</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+<!-- Heading -->
+<header>
+    <h1>To Do App</h1>
+  </header>
+
+<main>
+
+<!-- Search Bar -->
+<section id="search-bar">
+      <input type="text" placeholder = "Type to Search">
+    </section>
+
+<!-- Heading  -->
+<section id="task-list-heading">
+      <h2>Task List</h2>
+    </section>
+
+<!-- Task List -->
+<section id="task-list">
+
+<!-- Demo List -->
+ <div class="demo-list hide">
+   <div class = "output">
+        <input type="checkbox">
+   <div class="demo-output">
+   </div>
+
+   
+  </div> 
+  <div class="button">
+    
+    <button class="edit-btn"><i class="fa-regular fa-pen-to-square"></i></button>
+    
+    <button id="task-delete-btn" class="delete-btn"><i class="fa-regular fa-trash-can"></i></button>
+  </div>
+ </div>
+
+<!-- original list -->
+  <div class = "original-list">
+    
+  </div>
+</section>
+
+<!-- Input Box -->
+<section id="input">
+  <input type="text" placeholder = "Add your task...">
+  
+</section>
+
+<!-- Module One -->
+<section id="delete-module" class="hide">
+  <div class="delete-module">
+    <h3>Delete Task?</h3>
+    <p>Are you sure you want to delete this task?</p>
+    <div class="button delete-module-btn">
+      <button class="cancel-btn">
+        Cancel
+      </button>
+      <button class="delete-btn2">
+        Delete
+      </button>
+    </div>
+  </div>
+</section>
+
+<!-- Module Two -->
+<section id="edit-module" class="hide">
+  <div class="edit-module">
+    <input type="text" placeholder="Edit your task...">
+    <div class="button edit-module-btn">
+      <button id="edit-cancel-btn" class="cancel-btn">
+        Cancel
+      </button>
+      <button class="save-btn">
+        Save
+      </button>
+    </div>
+  </div>
+</section>
+    
+</main>
+
+
+</body>
+</html>
