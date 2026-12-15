@@ -1,98 +1,59 @@
-# LeetCode Solutions
+# LeetCode Solutions 🚀
 
-My LeetCode problem-solving journey using JavaScript.
+Welcome to my LeetCode Solutions repository!
 
-This repository contains my solutions to LeetCode problems, starting with basic approaches and gradually moving towards optimized solutions.
+This repository documents my journey of solving LeetCode problems using JavaScript.
 
-I'm focusing on understanding problem-solving logic, writing clean code, and learning Data Structures and Algorithms step by step.
+My goal is to improve my problem-solving skills, understand different algorithms and data structures, and learn how to write efficient solutions.
 
-## Goals
+## 🎯 Goals
 
-- Improve problem-solving skills.
-- Understand different approaches to solving problems.
+- Practice problem-solving with JavaScript.
+- Understand Brute Force and optimized approaches.
 - Learn Data Structures and Algorithms.
-- Understand Time and Space Complexity.
-- Start with Brute Force and gradually learn optimized solutions.
-- Practice JavaScript through real coding problems.
+- Analyze Time and Space Complexity.
+- Improve logical thinking and coding skills.
 
-## Language
+## 💻 Language
 
 - JavaScript
 
-## Topics Covered
+## 📚 Topics
 
-1. Arrays and Hashing
-2. Two Pointers
-3. Sliding Window
-4. Stack
-5. Binary Search
-6. Linked List
-7. Trees
-8. Graphs
-9. Dynamic Programming
-10. Backtracking
+- Arrays and Hashing
+- Two Pointers
+- Sliding Window
+- Stack
+- Binary Search
+- Linked Lists
+- Trees
+- Graphs
+- Dynamic Programming
+- Backtracking
 
-## Repository Structure
+## 📂 Repository Structure
 
-    LeetCode-Solutions/
-    │
-    ├── README.md
-    │
-    ├── 01-Arrays-and-Hashing/
-    │   ├── 01-Two-Sum/
-    │   │   ├── brute-force.js
-    │   │   └── README.md
-    │   │
-    │   └── 02-Contains-Duplicate/
-    │
-    ├── 02-Two-Pointers/
-    │
-    ├── 03-Sliding-Window/
-    │
-    ├── 04-Stack/
-    │
-    ├── 05-Binary-Search/
-    │
-    ├── 06-Linked-List/
-    │
-    ├── 07-Trees/
-    │
-    ├── 08-Graphs/
-    │
-    ├── 09-Dynamic-Programming/
-    │
-    └── 10-Backtracking/
+Solutions are organized by topic. Each problem has its own folder containing JavaScript solutions and a README explaining the problem, approach, and complexity analysis.
 
-## Problem-Solving Approach
+## 📈 Progress
 
-For each problem, I aim to:
+| # | Problem | Difficulty | Approach |
+|---|---|---|---|
+| 1 | Two Sum | Easy | Brute Force |
 
-1. Understand the problem statement.
-2. Identify the possible solution.
-3. Implement the solution using JavaScript.
-4. Perform a dry run.
-5. Analyze Time Complexity.
-6. Analyze Space Complexity.
-7. Explore optimized approaches.
+## 🧠 My Approach
 
-## Progress
+I believe in understanding the logic behind every solution rather than simply copying code.
 
-| # | Problem | Difficulty | Approach | Status |
-|---|---|---|---|---|
-| 1 | Two Sum | Easy | Brute Force | Completed |
+I start with simple approaches like Brute Force and then explore optimized solutions to understand how efficiency can be improved.
 
-## Learning Journey
+## 🔗 Profiles
 
-I believe that understanding the logic behind a solution is more important than simply getting the correct answer.
-
-I will document my progress, learn from different approaches, and continuously improve my problem-solving skills.
-
-One problem at a time. One concept at a time.
+- [LeetCode](https://leetcode.com/)
+- [GitHub](https://github.com/AliFaryadDev)
 
 ---
 
 **Author:** Muhammad Ali
 
-**GitHub:** https://github.com/AliFaryadDev
-
-**LeetCode:** https://leetcode.com/
+*One problem at a time. One concept at a time.*
