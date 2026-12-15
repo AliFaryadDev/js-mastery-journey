@@ -1,0 +1,190 @@
+* {
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+}
+
+body {
+  position: relative;
+  min-height: 100vh;
+  width: 100%;
+  background-color: #0f172a;
+  color: #f8fafc;
+  transition: opacity 0.3s ease;
+}
+
+header {
+  text-align: center;
+  padding: 10px;
+  margin-top: 50px;
+  color: #e2e8f0;
+  font-size: 24px;
+  transition: opacity 0.3s ease, transform 0.3s ease;
+}
+
+.msg_box {
+  position: fixed;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%) scale(1);
+  width: min(85vw, 340px);
+  padding: 28px 24px;
+  background-color: #1e293b;
+  border: 2px solid #94a3b8;
+  border-radius: 16px;
+  box-shadow: 0 12px 32px rgba(0, 0, 0, 0.65);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 20px;
+  text-align: center;
+  z-index: 10;
+  opacity: 1;
+  visibility: visible;
+  transition: opacity 0.3s ease, transform 0.3s cubic-bezier(0.22, 1, 0.36, 1), visibility 0.3s ease;
+}
+
+/* Jab msg_box chhupa ho to smooth fade + slight shrink */
+.msg_box.hide {
+  opacity: 0;
+  visibility: hidden;
+  pointer-events: none;
+  transform: translate(-50%, -50%) scale(0.9);
+}
+
+/* Baaki elements ke liye .hide */
+.hide {
+  opacity: 0;
+  pointer-events: none;
+  transition: opacity 0.25s ease;
+}
+
+.msg_box p {
+  font-size: 22px;
+  font-weight: 700;
+  color: #f8fafc;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 16px;
+}
+
+.msg_box p span {
+  font-size: 18px;
+  font-weight: 500;
+  color: #38bdf8;
+}
+
+.msg_box button {
+  padding: 14px 24px;
+  font-size: 16px;
+  font-weight: 600;
+  background-color: #38bdf8;
+  color: #06281e;
+  border: none;
+  border-radius: 24px;
+  cursor: pointer;
+  -webkit-tap-highlight-color: transparent;
+  transition: transform 0.28s cubic-bezier(0.34, 1.56, 0.64, 1), box-shadow 0.2s ease;
+}
+
+.msg_box button:active {
+  transform: scale(0.92);
+  transition-duration: 0.09s;
+}
+
+.game_section {
+  transition: opacity 0.3s ease, transform 0.3s ease;
+}
+
+.game_container {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  grid-template-rows: repeat(3, 1fr);
+  max-width: 90vw;
+  margin: 20px auto;
+  gap: 5px;
+  padding: 5px;
+  border-radius: 14px;
+  background-color: #1e293b;
+  border: 1px solid #334155;
+}
+
+.game_container button {
+  width: 100%;
+  aspect-ratio: 1 / 1;
+  border: none;
+  border-radius: 12px;
+  background-color: #27374d;
+  color: #f8fafc;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.35);
+  font-size: clamp(2rem, 6vw, 3.2rem);
+  font-weight: 700;
+  line-height: 1;
+  cursor: pointer;
+  -webkit-tap-highlight-color: transparent;
+  transition: transform 0.28s cubic-bezier(0.34, 1.56, 0.64, 1), box-shadow 0.2s ease;
+}
+
+.game_container button:hover:not(:disabled) {
+  transform: translateY(-2px);
+}
+
+.game_container button:active:not(:disabled) {
+  transform: scale(0.91);
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.45);
+  transition-duration: 0.08s;
+}
+
+.game_container button:disabled {
+  cursor: default;
+}
+
+/* Jab X ya O box mein aaye to smooth pop animation */
+.game_container button.pop {
+  animation: markPop 0.32s cubic-bezier(0.34, 1.56, 0.64, 1) forwards;
+}
+
+@keyframes markPop {
+  0% {
+    transform: scale(0.65);
+    opacity: 0.4;
+  }
+  65% {
+    transform: scale(1.08);
+    opacity: 1;
+  }
+  100% {
+    transform: scale(1);
+    opacity: 1;
+  }
+}
+
+.reset_button {
+  text-align: right;
+  margin: 30px 20px;
+}
+
+.reset_button button {
+  font-size: 28px;
+  width: 50px;
+  height: 50px;
+  border-radius: 50%;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  border: none;
+  line-height: 0.85;
+  font-weight: 500;
+  background-color: #334155;
+  color: #f8fafc;
+  cursor: pointer;
+  -webkit-tap-highlight-color: transparent;
+  transition: transform 0.32s cubic-bezier(0.34, 1.56, 0.64, 1), box-shadow 0.2s ease;
+}
+
+.reset_button button:active {
+  transform: scale(0.88) rotate(-75deg);
+  transition-duration: 0.09s;
+}
